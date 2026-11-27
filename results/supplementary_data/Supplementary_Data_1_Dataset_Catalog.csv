@@ -1,0 +1,28 @@
+Source,Domain / Scale,Official URL
+Bgee,Gene expression (tissue & cell type),https://www.bgee.org/download/gene-expression-calls
+BioGRID,Protein–protein interactions,https://downloads.thebiogrid.org/BioGRID
+ChEMBL,Bioactive compounds & targets,https://www.ebi.ac.uk/chembl/
+ClinVar,Gene–disease & phenotype variants,https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/
+CORUM,Mammalian protein complexes,https://mips.helmholtz-munich.de/corum/
+CTD,Chemical–gene interactions,https://ctdbase.org/downloads/
+DisGeNET,Gene–disease associations,https://www.disgenet.org/
+DOID,Disease Ontology hierarchy,https://purl.obolibrary.org/obo/doid.obo
+DrugCentral,"Approved drugs, targets & indications",https://drugcentral.org/download
+Entrez (NCBI Gene),Human gene identifiers,https://ftp.ncbi.nlm.nih.gov/gene/DATA/
+GO,"Gene Ontology (BP, MF, CC)",https://current.geneontology.org/ontology/go-basic.obo
+GWAS Catalog,Gene–disease & trait associations,https://www.ebi.ac.uk/gwas/docs/file-downloads
+HPA,"Subcellular, tissue & cell-type protein expression",https://www.proteinatlas.org/about/download
+HPO,Human Phenotype Ontology & annotations,https://hpo.jax.org/data/ontology
+HPRD,Curated human PTM sites,https://www.hprd.org/ (legacy archive)
+HuBMAP,Human tissue & dataset sampling,https://portal.hubmapconsortium.org/
+IntAct,Molecular interactions (IMEx),https://ftp.ebi.ac.uk/pub/databases/intact/current/psimitab/
+MONDO,Mondo Disease Ontology,https://purl.obolibrary.org/obo/mondo.obo
+OREGANO,"Drug repurposing, indications & labels (post-build)",https://gitlab.u-bordeaux.fr/erias/oregano
+Phospho.ELM,Phosphorylation PTM sites,http://phospho.elm.eu.org/
+PhosphoSitePlus,Curated PTM sites (human),https://www.phosphosite.org/staticDownloads
+Reactome,Curated human biological pathways,https://reactome.org/download-data
+SIDER,Drug side effects & indications,http://sideeffects.embl.de/download/
+SIGNOR,Causal signaling & complex formation,https://signor.uniroma2.it/downloads.php
+STRING,Protein interactions & co-expression,https://string-db.org/cgi/download
+UniProt,"Human proteome, GO & PTM annotations",https://ftp.uniprot.org/pub/databases/uniprot/current_release/
+Bouhaddou et al. (2020),Vero E6 orthologue-mapped PTM sites,https://doi.org/10.1016/j.cell.2020.06.034

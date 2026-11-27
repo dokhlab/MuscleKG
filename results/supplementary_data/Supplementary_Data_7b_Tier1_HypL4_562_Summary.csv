@@ -1,0 +1,4 @@
+model,n,triggered,norag_correct,norag_acc,hyp_l4_correct,hyp_l4_acc,delta,fixes,breaks,mcnemar_p
+phi4:14b,562,170,441,0.7847,443,0.7883,0.0036,22,20,8.776e-01
+qwen2.5:14b,562,169,438,0.7794,444,0.79,0.0107,16,10,3.269e-01
+llama3.1:latest,562,24,469,0.8345,463,0.8238,-0.0107,2,8,1.094e-01

@@ -1,0 +1,146 @@
+# environment.yml — conda environment for the MuscleKG repository (Neo4j loading, drug edges, analyses,
+# PyKEEN, benchmark).
+#
+# numpy>=2 is required by pykeen 1.11 and torch 2.7, so this environment cannot also hold the upstream
+# literature-mining pipeline (scispacy/spacy need numpy<2); that pipeline is not part of this repository.
+#
+# CUDA: torch is the cu128 build (CUDA 12.8). It runs on any recent NVIDIA GPU, including Blackwell
+# (RTX 50xx, compute capability 12.0), which the more common cu126 build cannot use ("no kernel image is
+# available for execution on the device"). It needs an NVIDIA driver that supports CUDA 12.8 (570 or newer).
+# Without a GPU everything except PyKEEN training runs normally.
+# Tested on: Ubuntu, NVIDIA RTX 5070 Ti (compute capability 12.0), driver 580.
+#
+# Direct dependencies are pinned; transitive ones are left to the solver.
+#
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate musclekg-addition
+
+name: musclekg-addition
+
+channels:
+  - conda-forge
+
+dependencies:
+  # torch 2.7, pykeen 1.11, numpy 2.2 and scikit-learn 1.6 all support
+  # 3.11-3.13. 3.11 chosen as the most broadly tested.
+  - python=3.11
+  - pip
+
+  # ==========================================================================
+  # Core numeric / data                                       [B][C]
+  # ==========================================================================
+  - pandas==2.2.3
+  - pyarrow
+  - numpy==2.2.5
+  - scipy==1.15.2
+  - scikit-learn==1.6.1
+  - networkx==3.4.2
+  - tqdm==4.67.1
+  - requests==2.32.3
+  - pyyaml==6.0.2
+  - tabulate==0.9.0
+  - psutil==7.0.0
+  - more-itertools==10.7.0
+  - beautifulsoup4==4.13.4
+
+  # ==========================================================================
+  # Visualisation / figures                                   [B][C]
+  # ==========================================================================
+  - matplotlib
+  - seaborn
+  - plotly
+  - cairosvg
+  - graphviz                  # system binary
+  - python-graphviz           # the Python binding [B] lists as "graphviz"
+
+  # ==========================================================================
+  # JupyterLab — rmMutations notebooks run here               [C]
+  # ==========================================================================
+  - jupyterlab
+  - ipykernel==6.29.5
+  - ipython==9.2.0
+  - jupyter_client==8.6.3
+  - jupyter_core==5.7.2
+
+  # ==========================================================================
+  # PyKEEN storage backends                                   [C]
+  # ==========================================================================
+  - sqlalchemy==2.0.40
+  - alembic==1.15.2
+  - optuna==4.3.0             # hyperparameter search
+
+  # ==========================================================================
+  # Drug-edge sources (scripts/drug_edges/)
+  # ==========================================================================
+  - rdflib>=7                 # add_oregano.py — parses the OREGANO Turtle file
+  - psycopg2>=2.9             # ingest_indications.py — DrugCentral public PostgreSQL
+  - pytest                    # tests/
+
+  # ==========================================================================
+  # pip-only
+  # ==========================================================================
+  - pip:
+    # ---- PyTorch, CUDA 12.8 for Blackwell sm_120 -------------------------
+    # [C] pinned cu126, which this GPU cannot run. See the CUDA note above.
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.7.0
+
+    # ---- Knowledge-graph embeddings ---------------------------- [B][C]
+    - pykeen==1.11.1
+    - class-resolver==0.6.0
+    - docdata==0.0.5
+    - more-click==0.1.2
+    - pystow==0.7.0
+    - torch-max-mem==0.1.4
+    - torch-ppr==0.0.8
+
+    # ---- Neo4j -------------------------------------------------- [B]
+    - neo4j>=5,<6              # official Python driver
+
+    # ---- Graph visualisation ------------------------------------ [B][C]
+    - pyvis
+    - ipycytoscape
+
+    # ---- Local LLM ---------------------------------------------- [B]
+    - ollama                   # client for the Ollama service on :11434
+
+    # ---- Misc --------------------------------------------------- [C]
+    - gdown==5.2.0
+    - dataclasses-json==0.6.7
+
+# ============================================================================
+# VERIFICATION after creating — run ALL of these
+#
+#   conda activate musclekg-addition
+#
+#   # 1. the CUDA build actually matches the GPU
+#   python -c "import torch; print(torch.__version__, torch.version.cuda, \
+#              torch.cuda.is_available(), torch.cuda.get_device_capability())"
+#     expect: 2.7.0  12.8  True  (<your GPU's compute capability>)
+#
+#   # 2. EXERCISE the GPU — is_available() returns True even when the
+#   #    kernels are wrong for the architecture. This is the real test.
+#   python -c "import torch; x=torch.randn(4000,4000,device='cuda'); \
+#              print((x@x).sum().item())"
+#
+#   # 3. the rest of the stack
+#   python -c "import pandas, numpy, networkx, scipy, sklearn; print('core OK')"
+#   python -c "import pykeen; print('pykeen', pykeen.get_version())"
+#   python -c "import neo4j; print('neo4j driver', neo4j.__version__)"
+#
+#   # 4. Neo4j is reachable (after run_all.sh step 2)
+#   python -c "from neo4j import GraphDatabase; \
+#              d=GraphDatabase.driver('bolt://localhost:7690', auth=('neo4j', 'musclekg_password_2026')); \
+#              d.verify_connectivity(); print('neo4j reachable')"
+#
+#   # 5. Ollama is reachable (:11434, localhost only)
+#   python -c "import ollama; print(ollama.list())"
+#
+# Step 2 is the one that catches a CUDA/architecture mismatch. Steps 4 and 5
+# need those services running and may legitimately fail if Neo4j or Ollama
+# is down — that is not an environment problem.
+#
+# Expected `conda env create` runtime: 10-25 minutes (torch + CUDA 12.8 is
+# roughly 3 GB of wheels).
+# ============================================================================

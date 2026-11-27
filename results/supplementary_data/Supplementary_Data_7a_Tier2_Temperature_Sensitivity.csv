@@ -1,0 +1,4 @@
+model,temperature,replicates,norag_mean_pct,norag_sd_pct,rag_mean_pct,rag_sd_pct,delta_pct,norag_reps,rag_reps
+llama3.1:latest,0.0,1,55.5,0.0,96.0,0.0,40.5,55.5,96.0
+llama3.1:latest,0.3,3,54.17,2.75,94.5,2.6,40.33,51.0;56.0;55.5,91.5;96.0;96.0
+llama3.1:latest,0.7,3,55.33,0.29,94.83,2.02,39.5,55.5;55.5;55.0,92.5;96.0;96.0

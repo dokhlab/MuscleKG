@@ -1,0 +1,42 @@
+# Neo4j for MuscleKG. run_all.py step 2 starts it:  docker compose -f configs/docker-compose.yml up -d musclekg
+# Bolt bolt://localhost:7690, browser http://localhost:7477, user neo4j / musclekg_password_2026.
+#
+# Every setting below has a default; run_all.py overrides them through environment variables, e.g. to run the
+# small sample graph (`run_all.py --sample`) beside the full one without touching it:
+#   MUSCLEKG_INSTANCE   project + container name; the database volumes are <instance>_data / <instance>_logs
+#   NEO4J_BOLT_PORT / NEO4J_HTTP_PORT   host ports (7690 / 7477)
+#   NEO4J_HEAP / NEO4J_PAGECACHE        memory (8g / 4g; e.g. 4g / 2g on a 16 GB machine)
+# Stopping or removing the container keeps the data; only `docker compose down -v` or `docker volume rm` deletes it.
+name: ${MUSCLEKG_INSTANCE:-musclekg}
+
+services:
+  musclekg:
+    image: neo4j:2026.06.0   # pinned: the version the graph was built and tested on (amd64 + arm64)
+    container_name: ${MUSCLEKG_INSTANCE:-musclekg}
+    ports:
+      - "${NEO4J_HTTP_PORT:-7477}:7474"   # browser
+      - "${NEO4J_BOLT_PORT:-7690}:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/musclekg_password_2026
+      NEO4J_PLUGINS: '["graph-data-science", "apoc"]'   # downloaded on first start (needs internet)
+      NEO4J_ACCEPT_LICENSE_AGREEMENT: "yes"
+      NEO4J_apoc_export_file_enabled: "true"
+      NEO4J_apoc_import_file_enabled: "true"
+      NEO4J_server_memory_heap_initial__size: "${NEO4J_HEAP:-8g}"
+      NEO4J_server_memory_heap_max__size: "${NEO4J_HEAP:-8g}"
+      NEO4J_server_memory_pagecache_size: "${NEO4J_PAGECACHE:-4g}"
+      NEO4J_db_transaction_timeout: "600s"
+    volumes:
+      - data:/var/lib/neo4j/data
+      - logs:/var/lib/neo4j/logs
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:7474"]   # image has wget, not curl
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 40s
+    restart: unless-stopped
+
+volumes:        # named <instance>_data / <instance>_logs by the project name above
+  data:
+  logs:

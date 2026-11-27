@@ -1,0 +1,241 @@
+rel,label,a,b,source,pubmed_hits,score
+associated_with_disease,true,AS3,major depressive disorder,GWASCatalog,2,2
+associated_with_disease,true,AS1,enteritis,GWASCatalog,1,2
+associated_with_disease,true,AS1,muscle tissue disorder,GWASCatalog,0,1
+associated_with_disease,true,NIHCOLE,type 2 diabetes mellitus,GWASCatalog,0,1
+associated_with_disease,true,CYCSP42,Parkinson disease,GWASCatalog,0,1
+associated_with_disease,true,HLA,systemic lupus erythematosus,GWASCatalog,1315,5
+associated_with_disease,true,HMGN2P18,peptic ulcer disease,GWASCatalog,0,1
+associated_with_disease,true,RNU6,gastric cancer,GWASCatalog,1,2
+associated_with_disease,true,HLA,duodenitis,GWASCatalog,9,5
+associated_with_disease,true,HLA,familial hyperlipidemia,GWASCatalog,0,1
+associated_with_disease,true,LINC02920,Parkinson disease,GWASCatalog,0,1
+associated_with_disease,true,LINC00581,bipolar disorder,GWASCatalog,0,1
+associated_with_disease,true,DRB5,dementia,GWASCatalog,9,5
+associated_with_disease,true,RNU1,osteoarthritis,GWASCatalog,0,1
+associated_with_disease,true,LINC03142,COVID-19,GWASCatalog,0,1
+associated_with_disease,true,RNU6,urinary bladder cancer,GWASCatalog,0,1
+associated_with_disease,true,DQB1,childhood onset asthma,GWASCatalog,0,1
+associated_with_disease,true,AS3,substance abuse,GWASCatalog,0,1
+associated_with_disease,true,DND1P1,schizophrenia,GWASCatalog,1,2
+associated_with_disease,true,DQB1,dermatophytosis,GWASCatalog,1,2
+associated_with_disease,true,GUSBP2,Parkinson disease,GWASCatalog,0,1
+associated_with_disease,true,RNU1,asthma,GWASCatalog,0,1
+associated_with_disease,true,CYCSP42,breast cancer,GWASCatalog,0,1
+associated_with_disease,true,AS1,spinal cord injury,GWASCatalog,8,5
+associated_with_disease,true,AS1,Parkinson disease,GWASCatalog,42,5
+associated_with_disease,true,RNU1,keratoconus,GWASCatalog,0,1
+associated_with_disease,true,AS1,benign colon neoplasm,GWASCatalog,0,1
+associated_with_disease,true,AS1,colorectal cancer,GWASCatalog,522,5
+associated_with_disease,true,SNORA70,schizophrenia,GWASCatalog,0,1
+associated_with_disease,true,LINC02183,psychiatric disorder,GWASCatalog,0,1
+associated_with_disease,true,HMGB1P5,color vision disorder,GWASCatalog,0,1
+associated_with_disease,true,AS1,nontoxic goiter,GWASCatalog,0,1
+associated_with_disease,true,SUMO2P2,asthma,GWASCatalog,0,1
+associated_with_disease,true,RNU6,essential hypertension,GWASCatalog,0,1
+associated_with_disease,true,LINC02503,major depressive disorder,GWASCatalog,0,1
+associated_with_disease,true,DRC8,urinary bladder cancer,ClinVar,0,1
+associated_with_disease,true,RNU6,disorder of pharynx,GWASCatalog,0,1
+associated_with_disease,true,CASC17,schizophrenia,GWASCatalog,0,1
+associated_with_disease,true,RNU6,fatty liver disease,GWASCatalog,0,1
+associated_with_disease,true,AS1,intestinal obstruction,GWASCatalog,0,1
+associated_with_disease,false,LINC01748,systemic mastocytosis,negative_control,0,1
+associated_with_disease,false,DQB1,alopecia,negative_control,25,5
+associated_with_disease,false,LINC02768,essential hypertension,negative_control,0,1
+associated_with_disease,false,LINC02778,nonpapillary renal cell carcinoma,negative_control,0,1
+associated_with_disease,false,WWP1P1,dry age related macular degeneration,negative_control,0,1
+associated_with_disease,false,HAUS6P1,hereditary breast carcinoma,negative_control,0,1
+associated_with_disease,false,SNHG5,inflammatory spondylopathy,negative_control,0,1
+associated_with_disease,false,LINC01798,pulmonary alveolar proteinosis,negative_control,0,1
+associated_with_disease,false,LINC01816,benign neoplasm of pituitary gland,negative_control,0,1
+associated_with_disease,false,LINC01370,disorder of pharynx,negative_control,0,1
+associated_with_disease,false,CRMA,periodontal disorder,negative_control,0,1
+associated_with_disease,false,KRT8P47,hepatocellular carcinoma,negative_control,0,1
+associated_with_disease,false,FTH1P7,T2-high asthma,negative_control,0,1
+associated_with_disease,false,EOLA2-DT,bronchopulmonary dysplasia,negative_control,0,1
+associated_with_disease,false,ZNF295,thymoma,negative_control,0,1
+associated_with_disease,false,LINC01816,kidney cancer,negative_control,0,1
+associated_with_disease,false,KRT8P47,osteoarthritis,negative_control,0,1
+associated_with_disease,false,CASC17,allergic disease,negative_control,0,1
+associated_with_disease,false,LINC01478,intrahepatic bile duct cancer,negative_control,0,1
+associated_with_disease,false,ACTBP9,digestive system infectious disorder,negative_control,0,1
+drug_target,true,SLC22A2,mexiletine,DrugCentral,1,2
+drug_target,true,SLC22A1,chlorhexidine,DrugCentral,0,1
+drug_target,true,S1PR4,siponimod,DrugCentral,4,3
+drug_target,true,PRKD3,midostaurin,DrugCentral,0,1
+drug_target,true,PAK4,fedratinib,DrugCentral,0,1
+drug_target,true,CA12,gentisic acid,DrugCentral,0,1
+drug_target,true,SLC22A1,diltiazem,DrugCentral,0,1
+drug_target,true,STK25,bosutinib,DrugCentral,0,1
+drug_target,true,SLC22A1,meptazinol,DrugCentral,0,1
+drug_target,true,ABCC6,cisplatin,DrugCentral,10,5
+drug_target,true,SLC22A2,ritonavir,DrugCentral,2,2
+drug_target,true,PAK4,sunitinib,DrugCentral,1,2
+drug_target,true,ROCK2,tofacitinib,DrugCentral,0,1
+drug_target,true,RIOK3,bosutinib,DrugCentral,0,1
+drug_target,true,SLC22A1,dextromethorphan,DrugCentral,1,2
+drug_target,true,PDPK1,ruboxistaurin,DrugCentral,0,1
+drug_target,true,ALDH1A1,retinol,DrugCentral,61,5
+drug_target,true,SLC22A2,mitoxantrone,DrugCentral,1,2
+drug_target,true,FFAR1,linoleic acid,DrugCentral,21,5
+drug_target,true,PRKD3,neratinib,DrugCentral,0,1
+drug_target,true,KCNH1,dofetilide,DrugCentral,1,2
+drug_target,true,STK10,afatinib,DrugCentral,0,1
+drug_target,true,ABCB11,alpidem,DrugCentral,0,1
+drug_target,true,CA12,resorcinol,DrugCentral,0,1
+drug_target,true,MGAM,migalastat,DrugCentral,0,1
+drug_target,true,IKBKB,fedratinib,DrugCentral,0,1
+drug_target,true,FFAR1,linolenic acid,DrugCentral,6,4
+drug_target,true,PHF2,amiodarone,DrugCentral,0,1
+drug_target,true,PIK3CD,bufylline,DrugCentral,0,1
+drug_target,true,ABCB11,paclitaxel,DrugCentral,2,2
+drug_target,true,CES2,benzoin,DrugCentral,0,1
+drug_target,true,PTGES,sulindac,DrugCentral,0,1
+drug_target,true,FFAR1,dodecanoic acid,DrugCentral,0,1
+drug_target,true,CA12,coumarin,DrugCentral,0,1
+drug_target,true,SYNJ1,pyrvinium,DrugCentral,0,1
+drug_target,true,PAK4,nintedanib,DrugCentral,0,1
+drug_target,true,BMPR1B,dasatinib,DrugCentral,0,1
+drug_target,true,SLC22A2,pentamidine,DrugCentral,0,1
+drug_target,true,SLC22A1,tacrine,DrugCentral,0,1
+drug_target,true,PAK4,axitinib,DrugCentral,0,1
+drug_target,false,PHF2,fentanyl,negative_control,0,1
+drug_target,false,PDPK1,glutamic acid,negative_control,1,2
+drug_target,false,TRPA1,propafenone,negative_control,0,1
+drug_target,false,NTSR2,pyrvinium,negative_control,0,1
+drug_target,false,KDM1A,atropine,negative_control,0,1
+drug_target,false,PTP4A3,topotecan,negative_control,0,1
+drug_target,false,CHUK,colchicine,negative_control,0,1
+drug_target,false,BMPR1B,vecuronium,negative_control,0,1
+drug_target,false,ESRRB,nordazepam,negative_control,0,1
+drug_target,false,GLRA3,pentoxifylline,negative_control,0,1
+drug_target,false,TRPA1,ruxolitinib,negative_control,0,1
+drug_target,false,KCNQ3,dronabinol,negative_control,0,1
+drug_target,false,IDH1,ethyl hydroxybenzoate,negative_control,0,1
+drug_target,false,SLC22A1,linolenic acid,negative_control,0,1
+drug_target,false,GRIN3B,aurothioglucose,negative_control,0,1
+drug_target,false,ABCB11,pyridoxine,negative_control,0,1
+drug_target,false,GLP2R,crizotinib,negative_control,0,1
+drug_target,false,SYNJ1,sirolimus,negative_control,0,1
+drug_target,false,PTP4A3,daunorubicinol,negative_control,0,1
+drug_target,false,FFAR1,metamizole,negative_control,0,1
+has_phenotype,true,rhabdoid tumor,Abdominal pain,HPO,17,5
+has_phenotype,true,aspergillosis,Dacryocystitis,HPO,4,3
+has_phenotype,true,glioblastoma,Paralysis,HPO,31,5
+has_phenotype,true,medulloblastoma,Increased intracranial pressure,HPO,37,5
+has_phenotype,true,aspergillosis,Pneumonia,HPO,1407,5
+has_phenotype,true,congenital myasthenic syndrome,Low-set ears,HPO,1,2
+has_phenotype,true,temporal arteritis,Epistaxis,HPO,0,1
+has_phenotype,true,tularemia,Abnormality of the nervous system,HPO,0,1
+has_phenotype,true,Zygomycosis,Pleural effusion,HPO,4,3
+has_phenotype,true,Neu-Laxova syndrome,Arthrogryposis multiplex congenita,HPO,0,1
+has_phenotype,true,Emery-Dreifuss muscular dystrophy,Absent muscle fiber emerin,HPO,0,1
+has_phenotype,true,temporal arteritis,Optic atrophy,HPO,10,5
+has_phenotype,true,Neu-Laxova syndrome,Spina bifida,HPO,1,2
+has_phenotype,true,Zygomycosis,Hemoptysis,HPO,5,4
+has_phenotype,true,auriculocondylar syndrome,Glossoptosis,HPO,0,1
+has_phenotype,true,congenital syphilis,Cataract,HPO,3,3
+has_phenotype,true,congenital myasthenic syndrome,Arthrogryposis multiplex congenita,HPO,6,4
+has_phenotype,true,Pyle disease,Mandibular prognathia,HPO,0,1
+has_phenotype,true,temporal arteritis,Ptosis,HPO,9,5
+has_phenotype,true,congenital syphilis,Notched primary central incisor,HPO,0,1
+has_phenotype,true,Zygomycosis,Periorbital edema,HPO,1,2
+has_phenotype,true,rhabdoid tumor,Anemia,HPO,12,5
+has_phenotype,true,Zygomycosis,Cellulitis,HPO,16,5
+has_phenotype,true,poliomyelitis,Skeletal muscle atrophy,HPO,0,1
+has_phenotype,true,osteoporosis,Autosomal dominant inheritance,HPO,17,5
+has_phenotype,true,auriculocondylar syndrome,Respiratory distress,HPO,2,2
+has_phenotype,true,geleophysic dysplasia,Asthma,HPO,1,2
+has_phenotype,true,Zygomycosis,Mastoiditis,HPO,0,1
+has_phenotype,true,Neu-Laxova syndrome,Depressed nasal ridge,HPO,0,1
+has_phenotype,true,aspergillosis,Chest pain,HPO,117,5
+has_phenotype,true,congenital syphilis,Tibial bowing,HPO,0,1
+has_phenotype,true,poliomyelitis,Areflexia,HPO,7,5
+has_phenotype,true,aspergillosis,Functional motor deficit,HPO,0,1
+has_phenotype,true,congenital syphilis,Semilunar tooth,HPO,0,1
+has_phenotype,true,congenital myasthenic syndrome,Dysphagia,HPO,10,5
+has_phenotype,true,Emery-Dreifuss muscular dystrophy,Waddling gait,HPO,2,2
+has_phenotype,true,aspergillosis,Hepatitis,HPO,127,5
+has_phenotype,true,congenital syphilis,Hyperplasia of the maxilla,HPO,0,1
+has_phenotype,true,medulloblastoma,Back pain,HPO,7,5
+has_phenotype,true,Zygomycosis,Retinal arterial occlusion,HPO,0,1
+has_phenotype,false,medulloblastoma,Glaucoma,negative_control,0,1
+has_phenotype,false,cone dystrophy,Gastrointestinal infarctions,negative_control,0,1
+has_phenotype,false,auriculocondylar syndrome,Thickened skin,negative_control,0,1
+has_phenotype,false,medulloblastoma,Ptosis,negative_control,1,2
+has_phenotype,false,medulloblastoma,Wide mouth,negative_control,0,1
+has_phenotype,false,dengue disease,Skeletal muscle atrophy,negative_control,0,1
+has_phenotype,false,synpolydactyly,Vitritis,negative_control,0,1
+has_phenotype,false,rhabdoid tumor,Cognitive impairment,negative_control,0,1
+has_phenotype,false,intestinal neuroendocrine tumor G1,Papule,negative_control,0,1
+has_phenotype,false,chondrosarcoma,Absent fingernail,negative_control,0,1
+has_phenotype,false,ear malformation,Thick eyebrow,negative_control,0,1
+has_phenotype,false,Zimmermann-Laband syndrome,Long philtrum,negative_control,0,1
+has_phenotype,false,geleophysic dysplasia,Low self-esteem,negative_control,0,1
+has_phenotype,false,keratosis pilaris atrophicans,Endocarditis,negative_control,0,1
+has_phenotype,false,ear malformation,Deep palmar crease,negative_control,0,1
+has_phenotype,false,chondrosarcoma,Mulberry molar,negative_control,0,1
+has_phenotype,false,Ochoa syndrome,Seizure,negative_control,0,1
+has_phenotype,false,cone dystrophy,Premature birth,negative_control,0,1
+has_phenotype,false,osteoporosis,Adult onset,negative_control,95,5
+has_phenotype,false,short QT syndrome,Cerebellar medulloblastoma,negative_control,0,1
+interacts_with,true,NDUFAB1,NDUFA3,STRING,2,2
+interacts_with,true,AP4M1,AP1G1,STRING,0,1
+interacts_with,true,SYNJ2,SYNJ1,STRING,6,4
+interacts_with,true,VCY,PRY2,STRING,0,1
+interacts_with,true,SOCS2,JAK2,STRING,86,5
+interacts_with,true,PPIH,PRPF6,STRING,0,1
+interacts_with,true,DHX15,DKC1,MULTI_SOURCE,0,1
+interacts_with,true,CLDN5,CLDN3,MULTI_SOURCE,50,5
+interacts_with,true,LPIN1,PLPP3,STRING,1,2
+interacts_with,true,NDUFC1,NDUFB6,STRING,0,1
+interacts_with,true,NUDT21,PCF11,MULTI_SOURCE,0,1
+interacts_with,true,UPK2,UPK1B,STRING,9,5
+interacts_with,true,GATC,NARS1,STRING,0,1
+interacts_with,true,OPA1,MFN2,STRING,757,5
+interacts_with,true,NRP1,SEMA3D,STRING,11,5
+interacts_with,true,ALOX15B,ALOX12B,STRING,14,5
+interacts_with,true,AIM2,MEFV,STRING,13,5
+interacts_with,true,AGPAT2,GNPAT,STRING,0,1
+interacts_with,true,CDC7,CDC45,STRING,51,5
+interacts_with,true,SYNJ2,INPP4B,STRING,1,2
+interacts_with,true,ATP8B1,ATP10A,STRING,6,4
+interacts_with,true,PLRG1,SNRNP200,STRING,0,1
+interacts_with,true,NDUFS8,NDUFC1,STRING,1,2
+interacts_with,true,UQCRQ,NDUFS2,MULTI_SOURCE,2,2
+interacts_with,true,PLIN1,CIDEA,STRING,18,5
+interacts_with,true,PIK3C2A,INPP4B,STRING,0,1
+interacts_with,true,NARS1,GATB,STRING,0,1
+interacts_with,true,SUPT5H,ELL2,STRING,0,1
+interacts_with,true,AP5Z1,AP2A2,STRING,0,1
+interacts_with,true,RRP9,UTP20,STRING,0,1
+interacts_with,true,BUB1,CCNB2,STRING,100,5
+interacts_with,true,ZNF593,RSL1D1,STRING,0,1
+interacts_with,true,AP4M1,AP5Z1,STRING,0,1
+interacts_with,true,GABRP,TRAK2,STRING,1,2
+interacts_with,true,NDUFAB1,NDUFB1,STRING,0,1
+interacts_with,true,VCY,PRYP3,STRING,0,1
+interacts_with,true,YAP1,PRRG2,STRING,1,2
+interacts_with,true,TOR1A,SGCE,STRING,30,5
+interacts_with,true,AURKA,CCNB2,MULTI_SOURCE,71,5
+interacts_with,true,UQCRQ,NDUFS7,MULTI_SOURCE,1,2
+interacts_with,false,LIPT2,MYMK,negative_control,0,1
+interacts_with,false,MAP2K7,CCP110,negative_control,0,1
+interacts_with,false,ESYT2,CHUK,negative_control,0,1
+interacts_with,false,RHOD,DHRS3,negative_control,0,1
+interacts_with,false,KDM1A,LCE2B,negative_control,0,1
+interacts_with,false,DVL1,CCNT1,negative_control,0,1
+interacts_with,false,NDC80,NPHS1,negative_control,0,1
+interacts_with,false,SDHAF1,PRYP4,negative_control,0,1
+interacts_with,false,CLCA1,CYP7B1,negative_control,0,1
+interacts_with,false,SDHAF1,RRP9,negative_control,0,1
+interacts_with,false,SNAP91,ADAM10,negative_control,0,1
+interacts_with,false,PLK4,PER2,negative_control,0,1
+interacts_with,false,TK2,RP2,negative_control,0,1
+interacts_with,false,FZD9,TRAK2,negative_control,0,1
+interacts_with,false,MRAS,KDM4A,negative_control,0,1
+interacts_with,false,MYL12B,EFNA2,negative_control,0,1
+interacts_with,false,KDM1A,RGS16,negative_control,0,1
+interacts_with,false,NFKBIE,ADCY9,negative_control,0,1
+interacts_with,false,SYNJ1,HUS1,negative_control,0,1
+interacts_with,false,CLCA1,ENC1,negative_control,0,1

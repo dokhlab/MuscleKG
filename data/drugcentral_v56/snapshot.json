@@ -1,0 +1,32 @@
+{
+  "source": "DrugCentral public PostgreSQL unmtid-dbs.net:5433/drugcentral",
+  "pulled_at": "2026-10-16T14:23:17",
+  "files": {
+    "indications.tsv": {
+      "rows": 38632,
+      "sql": "SELECT s.id AS struct_id, s.name AS drug_name, o.relationship_name, o.umls_cui, o.concept_name, o.cui_semantic_type FROM omop_relationship o JOIN structures s ON s.id = o.struct_id WHERE o.relationship_name IN ('indication', 'off-label use', 'contraindication') AND o.umls_cui IS NOT NULL",
+      "sha256": "13ae1264d5fc388692f6dfcff9854899de759bcb5dabdd9e755198fe790c9c6a"
+    },
+    "synonyms.tsv": {
+      "rows": 23875,
+      "sql": "SELECT id AS struct_id, lower(name) AS syn FROM synonyms",
+      "sha256": "b9cc1cfdaef113415da201970c577cc51359477315c4df0b38700d87aac9e075"
+    },
+    "identifiers.tsv": {
+      "rows": 21587,
+      "sql": "SELECT struct_id, id_type, identifier FROM identifier WHERE id_type IN ('ChEMBL_ID', 'PUBCHEM_CID', 'DRUGBANK_ID', 'UNII')",
+      "sha256": "7e13c0ad048629b2b0092ebe923fc24517374b87a6ee75846fc7073261c3c1b4"
+    },
+    "pubchem_names.tsv": {
+      "rows": 5051,
+      "sql": "SELECT i.identifier AS cid, s.name FROM identifier i JOIN structures s ON s.id = i.struct_id WHERE i.id_type = 'PUBCHEM_CID'",
+      "sha256": "175bd89299e0e5f4045b4ffd2ca57e63aba010e934e93d937ca6d6e76d6565c1"
+    }
+  },
+  "dbversion": [
+    {
+      "version": "56",
+      "dtime": "2026-09-02 00:55:33.731"
+    }
+  ]
+}

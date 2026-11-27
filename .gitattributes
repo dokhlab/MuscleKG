@@ -1,0 +1,14 @@
+# Keep line endings stable on every OS (Windows git would otherwise convert them on checkout).
+* text=auto eol=lf
+*.sh  text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Data files: never convert. The tables use CRLF line endings and are checked against the SHA-256 checksums in
+# results/tables/table5_data_records.csv, which any conversion would break.
+data/**   -text
+*.tsv     -text
+*.csv     -text
+*.ttl     -text
+*.png     binary
+*.pdf     binary

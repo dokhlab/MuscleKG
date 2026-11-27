@@ -1,0 +1,18 @@
+# Minimal pip install for run_all.py steps 1-7 (no PyTorch / PyKEEN / Jupyter), e.g. for CI or a quick try.
+# Python 3.11-3.13 (matplotlib 3.11 needs 3.11+).
+#   python -m venv .venv && . .venv/bin/activate        (Windows: .venv\Scripts\activate)
+#   pip install -r requirements-core.txt
+# Also needs the Graphviz program `dot` for steps 6-7 (apt/brew/winget install graphviz).
+# The full environment (notebooks, PyKEEN, benchmark) is environment.yml; versions here match it.
+pandas==2.2.3
+numpy==2.2.5
+networkx==3.4.2
+tqdm==4.67.1
+matplotlib==3.11.2
+rdflib==7.6.0
+neo4j==5.28.8
+pyvis==0.3.2
+graphviz==0.21
+psycopg2-binary>=2.9      # only for --live DrugCentral queries
+pytest>=8
+pyarrow>=14                # optional, for scripts/build/export_parquet.py

@@ -1,0 +1,49 @@
+task,disease,disease_id,rank,candidate,candidate_id,rotate_score,pubmed_hits
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,1,ITCH,ITCH,-11.6955,0
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,2,HUWE1,HUWE1,-11.8585,1
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,3,RIF1,RIF1,-11.8916,0
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,4,FAS,FAS,-11.9152,7
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,5,FGFR1,FGFR1,-11.9192,3
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,6,HACE1,HACE1,-11.9217,0
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,7,NCOA1,NCOA1,-11.9273,0
+gene_disease,Duchenne muscular dystrophy,Duchenne muscular dystrophy,8,TP63,TP63,-11.929,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,1,CYP51A1,CYP51A1,-11.7321,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,2,ATP11C,ATP11C,-11.745,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,3,HUWE1,HUWE1,-11.7988,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,4,ATG16L1,ATG16L1,-11.831,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,5,BCAR1,BCAR1,-11.8393,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,6,VIM,VIM,-11.863,0
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,7,BAX,BAX,-11.9176,1
+gene_disease,Becker muscular dystrophy,Becker muscular dystrophy,8,ASPM,ASPM,-11.9179,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,1,BCAR1,BCAR1,-11.1787,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,2,VIM,VIM,-11.299,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,3,NCOA1,NCOA1,-11.3092,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,4,NIN,NIN,-11.3142,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,5,HUWE1,HUWE1,-11.3199,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,6,CYP51A1,CYP51A1,-11.3888,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,7,WNK1,WNK1,-11.3999,0
+gene_disease,Emery-Dreifuss muscular dystrophy,Emery-Dreifuss muscular dystrophy,8,CYB5R3,CYB5R3,-11.4158,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,1,FER1L4,FER1L4,-13.5318,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,2,VIM,VIM,-13.6707,1
+gene_disease,Myasthenia gravis,Myasthenia gravis,3,RASSF1,RASSF1,-13.7643,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,4,CAMK2B,CAMK2B,-13.824,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,5,ZMYND8,ZMYND8,-13.8373,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,6,SLC9A3R2,SLC9A3R2,-13.841,0
+gene_disease,Myasthenia gravis,Myasthenia gravis,7,BAX,BAX,-13.8479,5
+gene_disease,Myasthenia gravis,Myasthenia gravis,8,NIN,NIN,-13.8516,0
+gene_disease,Dermatomyositis,Dermatomyositis,1,APOB,APOB,-14.0607,0
+gene_disease,Dermatomyositis,Dermatomyositis,2,CSNK1A1,CSNK1A1,-14.0611,0
+gene_disease,Dermatomyositis,Dermatomyositis,3,SLC9A3R1,SLC9A3R1,-14.0701,0
+gene_disease,Dermatomyositis,Dermatomyositis,4,AKT,AKT,-14.0872,7
+gene_disease,Dermatomyositis,Dermatomyositis,5,CACNA1G,CACNA1G,-14.1046,0
+gene_disease,Dermatomyositis,Dermatomyositis,6,PLCB1,PLCB1,-14.1113,0
+gene_disease,Dermatomyositis,Dermatomyositis,7,RASSF1,RASSF1,-14.1273,0
+gene_disease,Dermatomyositis,Dermatomyositis,8,SNCAIP,SNCAIP,-14.1323,0
+gene_disease,polymyositis,polymyositis,1,UBE3A,UBE3A,-12.4591,0
+gene_disease,polymyositis,polymyositis,2,TP53,TP53,-12.6233,0
+gene_disease,polymyositis,polymyositis,3,RIMS1,RIMS1,-12.7396,0
+gene_disease,polymyositis,polymyositis,4,HNF4A,HNF4A,-12.7415,0
+gene_disease,polymyositis,polymyositis,5,KDM4C,KDM4C,-12.761,0
+gene_disease,polymyositis,polymyositis,6,SGK1,SGK1,-12.7892,0
+gene_disease,polymyositis,polymyositis,7,ATG16L1,ATG16L1,-12.7992,0
+gene_disease,polymyositis,polymyositis,8,NCF1,NCF1,-12.7999,0

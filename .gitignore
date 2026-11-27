@@ -1,0 +1,31 @@
+# Large data tables (> 50 MB; GitHub rejects files > 100 MB). Distributed via the data repository —
+# see "Data" in README.md. Place them at these paths after downloading.
+data/base/assertions_rmMutations.tsv
+data/base/nodes_rmMutations_strict_connected.tsv
+data/oregano_v3/oreganov2.1_metadata_complete.ttl
+
+# Everything the code writes
+output/
+
+# Archives of the repository (e.g. centralMKG.tar.xz) — too large for git; share them separately
+/*.tar.*
+/*.zip
+
+# Optional analysis inputs (PyKEEN-NSX source for the archived search notebook) — see "Data" in README.md
+external/
+
+# Files set aside for review before deletion
+to_delete/
+
+# Python / Jupyter
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.Trash-*/
+.vscode/
+.idea/
