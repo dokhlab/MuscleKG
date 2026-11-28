@@ -73,8 +73,9 @@ python run_all.py --clean-sample
 The full node and edge tables (~1.9 GB) and the trained `RotatE` checkpoint
 (~889 MB) are distributed via Zenodo rather than in the git tree because of
 their size. Download `nodes_rmMutations_strict_connected.tsv` and
-`assertions_rmMutations.tsv` from Zenodo (`[ZENODO_DOI]`) into `data/base/`,
-or fetch them automatically once `MUSCLEKG_DATA_URL` is set:
+`assertions_rmMutations.tsv` from Zenodo
+([10.5281/zenodo.24633078](https://doi.org/10.5281/zenodo.24633078)) using
+`python scripts/get_data.py`, or place them manually in `data/base/`:
 
 | file | size | SHA-256 |
 |---|---|---|
@@ -85,7 +86,7 @@ Verify checksums and build the full Neo4j graph (`bolt://localhost:7690`,
 `neo4j` / `musclekg_password_2026`; requires >= 14 GB Docker memory):
 
 ```bash
-python scripts/get_data.py --verify
+python scripts/get_data.py
 python run_all.py
 ```
 

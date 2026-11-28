@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if (p / "musclekg" / "paths.py").exists())))   # repo root
 from musclekg import paths
 
-DATA_URL = os.environ.get("MUSCLEKG_DATA_URL", "")   # set on release (data repository link)
+DATA_URL = os.environ.get("MUSCLEKG_DATA_URL", "https://zenodo.org/records/24633078/files")
 RECORDS = paths.PKG_ROOT / "results" / "data_manifest.csv"
 NEEDED = {paths.NODES_RMMUT, paths.ASSERTIONS_RMMUT}   # the large tables run_all.py needs
 
@@ -94,8 +94,11 @@ def main():
         if free < need + 1:
             sys.exit(f"Not enough disk space: {need:.1f} GB to download, {free:.1f} GB free")
         for r in missing:
-            rel = r["record"].removeprefix("data/")
-            download(f"{DATA_URL.rstrip('/')}/{rel}", paths.PKG_ROOT / r["record"])
+            if "zenodo.org" in DATA_URL:
+                url = f"{DATA_URL.rstrip('/')}/{Path(r['record']).name}?download=1"
+            else:
+                url = f"{DATA_URL.rstrip('/')}/{r['record'].removeprefix('data/')}"
+            download(url, paths.PKG_ROOT / r["record"])
     else:
         print("all requested large tables are present")
     print("verifying checksums:")
